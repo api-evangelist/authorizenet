@@ -97,12 +97,49 @@ Model Context Protocol servers that expose the API to agents.
 
 - [authorize-net-mcp](https://apis.io/servers/authorizenet/authorize-net-mcp/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Authorize.net Agentic Access](https://apis.io/agentic-access/authorizenet/authorizenet-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [AnetApiRequest](https://apis.io/schemas/authorizenet/authorizenet-anet-api-request/)
+- [AnetApiResponse](https://apis.io/schemas/authorizenet/authorizenet-anet-api-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Authorizenet Context](https://apis.io/jsonld/authorizenet/authorizenet-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Authorize.net Transactions Api Phrasing Overlay](https://apis.io/overlays/authorizenet/authorizenet-transactions-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Authorize.net API Rules](https://apis.io/rules/authorizenet/authorizenet-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Authorizenet Authentication](https://apis.io/security/authorizenet/authorizenet-authentication/)
-- [Authorizenet Domain Security](https://apis.io/security/authorizenet/authorizenet-domain-security/)
+- [Authorize.net Authentication](https://apis.io/security/authorizenet/authorizenet-authentication/)
+- [Authorize.net Domain Security](https://apis.io/security/authorizenet/authorizenet-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Authorize.net Plans Pricing](https://apis.io/plans/authorizenet/authorizenet-plans-pricing/)
 
 ## Where to find this API
 
@@ -115,6 +152,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.authorize.net/sign-up/pricing.html)
 - [Sign up](https://www.authorize.net/sign-up.html)
 - [Support](https://developer.authorize.net/support.html)
+- [Blog](https://www.authorize.net/blog/features.html)
 - [Terms of service](https://www.authorize.net/about-us/terms.html)
 - [Privacy policy](https://www.authorize.net/about-us/privacy.html)
 - [GitHub](https://github.com/AuthorizeNet)
@@ -122,18 +160,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 8.1 |
-| Contract governance | 4.5 |
-| Operational transparency | 26.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 61.9 |
 | Access clarity | 44.7 |
 
-**Agent readiness 25.9** — agent-aware
+**Agent readiness 25.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -146,7 +184,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -156,8 +194,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 29.5** — Payments
+**Regulatory alignment 24.1** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/authorizenet/](https://apis.io/providers/authorizenet/).
 
